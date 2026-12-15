@@ -1,0 +1,19 @@
+{
+  "name": "data-broker-cleanup",
+  "owner": {
+    "name": "dennys-perez",
+    "url": "https://github.com/dennys-perez"
+  },
+  "metadata": {
+    "description": "A plugin that removes your personal information from data brokers and people-search sites.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "data-broker-cleanup",
+      "source": "./",
+      "description": "Remove your personal information from data brokers and people-search sites, with a weekly recheck.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "data-broker-cleanup",
+  "version": "1.0.0",
+  "description": "Remove your personal information from data brokers and people-search sites: find every listing, send removal requests citing your state's privacy law, submit opt-outs in your browser, and recheck weekly.",
+  "author": {
+    "name": "dennys-perez",
+    "url": "https://github.com/dennys-perez"
+  },
+  "homepage": "https://github.com/dennys-perez/data-broker-cleanup",
+  "repository": "https://github.com/dennys-perez/data-broker-cleanup",
+  "keywords": ["privacy", "data-brokers", "people-search", "opt-out", "personal-data"]
+}
